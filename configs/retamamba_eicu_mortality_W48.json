@@ -1,0 +1,20 @@
+{
+  "lr": 0.0005904216215113579,
+  "weight_decay": 1.7094126280509886e-06,
+  "dropout": 0.03160558136833838,
+  "grad_clip_norm": 0.5,
+  "early_stop_patience": 10,
+  "hidden_dim": 96,
+  "layers": 5,
+  "mamba_d_state": 96,
+  "mamba_d_conv": 2,
+  "mamba_expand": 3,
+  "temporal_scales": "60,120,240",
+  "scale_drop": 0.0,
+  "token_budget": 32,
+  "dt_init_logit": -2.717467486710301,
+  "dt_min_decay": 0.000428894112472012,
+  "pool_type": "last",
+  "use_weaving": true,
+  "use_router": true
+}
